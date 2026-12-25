@@ -1,8 +1,8 @@
 cask "cloom" do
-  version "1.1.0"
-  sha256 "7cc3485f5611c2614648b9e1602c545b10c4e12c6c3a8925b426d8e53ff881d4"
+  version "1.2.0"
+  sha256 "950984d39c007bb6093b514ce7f569149cc0caace07fcbc1296faa965818bd98"
 
-  url "https://github.com/iamsachin/cloom/releases/download/v1.1.0/Cloom-1.1.0.dmg"
+  url "https://github.com/iamsachin/cloom/releases/download/v1.2.0/Cloom-1.2.0.dmg"
   name "Cloom"
   desc "Open-source screen recorder for macOS"
   homepage "https://github.com/iamsachin/cloom"
